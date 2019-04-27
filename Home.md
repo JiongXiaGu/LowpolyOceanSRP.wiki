@@ -20,3 +20,8 @@ Welcome to the LowpolyOceanSRP wiki!
 | Back Side Refraction | Close, Simple, Offst |
 | Back Point Light | Close, Blinn-Phong |
 | Back Point Light Style | Pixel, Flat |
+
+### Under ocean effect
+| Type name | Support modes |
+| -- | -- |
+| Fog | Linear, Exponential, ExponentialSquared |
