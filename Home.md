@@ -24,4 +24,7 @@ Welcome to the LowpolyOceanSRP wiki!
 ### Under ocean effect
 | Type name | Support modes |
 | -- | -- |
+| Main Light | Close, Attenuation |
+| Caustics | FromMainLight |
+| Caustics Update Mode | Texture, TextureArray(dx11/dx12) |
 | Fog | Linear, Exponential, ExponentialSquared |
