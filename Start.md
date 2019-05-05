@@ -13,3 +13,6 @@
 * Use "Assets/Create/LowpolyOceanSRP/UnderOceanData" to create underwater effect data.
 * Create an empty gameObject and add component "UnderEffectVolume", add the underwater effect data just created.
 * Create an empty object, add components "MeshFilter", "MeshRenderer", add mesh(this mesh you can find in package "LowpolyOcean/Models/Mark.fbx"), add material and change the shader to "LowpolyOceanSRP/UnderOceanMark", specify the underwater area.
+
+### Build
+* [ShaderVariants](https://docs.unity3d.com/Manual/SL-MultipleProgramVariants.html) need to be configured before Compilation. Can be configured by this shortcut method "Assets/LowpolyOceanSRP/UpdateShaderVariant", select the water material and underwater effect data that need to be compiled, and then execute this method.
