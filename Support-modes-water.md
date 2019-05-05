@@ -1,19 +1,19 @@
 
 | Type name | Support modes |
 | -- | -- |
-| **Tessellation** | Only work in DX11 |
-| - _Fixed_ |  |
-| - _Distance_ |  |
-| **Wave Gerstner** | |
-| - _Blend4_ |  |
-| - _Blend6_ |  |
-| - _Blend8_ |  |
-| **Main Light** |  |
-| - _Blinn-Phong_ |  |
-| **Main Light Style** |  |
-| - _Pixel_ |  |
-| - _Flat_ |  |
-| **Refraction** |  |
+| **Tessellation** | Mesh subdivision, Only work in DX11. |
+| - _Fixed_ | Fixed subdivision value. |
+| - _Distance_ | Determine the subdivision value by distance. |
+| **Wave Gerstner** | Use _Gerstner_ to calculate the waves. |
+| - _Blend4_ | Blend up to 4 waves. |
+| - _Blend6_ | Blend up to 6 waves. |
+| - _Blend8_ | Blend up to 8 waves. |
+| **Main Light** | Main light lighting model. |
+| - _Blinn-Phong_ | Blinn-Phong |
+| **Main Light Style** | Main light lighting style. |
+| - _Pixel_ | Calculated in pixels. |
+| - _Flat_ | Calculated by model triangle. |
+| **Refraction** | refraction effect. |
 | - _Simple_ |  |
 | - _Offst_ |  |
 | - _OffsetSample_ |  |
