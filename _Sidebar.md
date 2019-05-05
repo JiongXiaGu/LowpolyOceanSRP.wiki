@@ -1,6 +1,7 @@
 ## Contents 
 
 [Home](Home)
+[Start](Start)
 
 <details>
 <summary>Water effects</summary>
