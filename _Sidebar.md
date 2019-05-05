@@ -29,8 +29,8 @@
 <p>
 
 * [Performance](Performance)
-* [ShaderVariant](ShaderVariant)
-* [Scene Guide](Scene-Guide)
+* [Shader variant](Shader-variant)
+* [Scene guide](Scene-guide)
 
 </p>
 </details>
