@@ -8,7 +8,7 @@
 <summary>Water effects</summary>
 <p>
 
-* [1](1)
+* [Support modes](Support-modes-water)
 
 </p>
 </details>
@@ -18,7 +18,7 @@
 <summary>Under water effects</summary>
 <p>
 
-* [1](1)
+* [Support modes](Support-modes-underwater)
 
 </p>
 </details>
