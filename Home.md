@@ -4,7 +4,7 @@ Style is _Low poly_.
 
 Supports water surface and under water effects, and under water effects can be seamlessly switches.
 
-You can buy the SRP version in [Unity asset store](https://assetstore.unity.com/packages/slug/134311) or use the [Built-in RP version](https://github.com/JiongXiaGu/LowpolyOcean) for free.
+You can buy the LWRP version in [Unity asset store](https://assetstore.unity.com/packages/slug/134311) or use the [Built-in RP version](https://github.com/JiongXiaGu/LowpolyOcean) for free.
 
 
 
