@@ -1,9 +1,9 @@
-Welcome to the LowpolyOceanSRP wiki!
+Welcome to the LowpolyWaterSRP wiki!
 
 
 ## Support modes
 
-### Ocean shader
+### Water effects
 | Type name | Support modes |
 | -- | -- |
 | **Tessellation** | Close, Fixed, Distance |
@@ -23,7 +23,7 @@ Welcome to the LowpolyOceanSRP wiki!
 | Back Point Light | Close, Blinn-Phong |
 | Back Point Light Style | Pixel, Flat |
 
-### Under ocean effect
+### Under water effects
 | Type name | Support modes |
 | -- | -- |
 | Main Light | Close, Attenuation |
