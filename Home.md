@@ -6,7 +6,7 @@ Welcome to the LowpolyWaterSRP wiki!
 ### Water effects
 | Type name | Support modes |
 | -- | -- |
-| **Tessellation** | Close, Fixed, Distance |
+| **Tessellation** | Only work in DX11 |
 | - _Fixed_ |  |
 | - _Distance_ |  |
 | Wave Gerstner | Close, Blend2, Blend4, Blend6 |
