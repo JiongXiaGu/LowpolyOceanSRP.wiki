@@ -71,3 +71,5 @@ Thanks to SRP! Now many features are getting faster.
 | - _ExponentialSquared_ |  |
 | **AreaClip** |  |
 | - _Simple_ |  |
+
+## Thanks
