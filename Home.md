@@ -6,6 +6,7 @@ Supports water surface and under water effects, and under water effects can be s
 
 Thanks _SRP_! Now many features are getting faster.
 
+You can buy the SRP version in [Unity asset store](https://assetstore.unity.com/packages/slug/134311) or use the [Built-in RP version](https://github.com/JiongXiaGu/LowpolyOcean) for free.
 
 ## Benefits and Features
 - Low polygon style.
@@ -21,8 +22,6 @@ Thanks _SRP_! Now many features are getting faster.
 - Only support **Lightweight RP.Forward** rendering path.
 - Script running version is **.Net4.0**.
 - Most features are too expensive for mobile devices, so **not recommend for mobile devices**.
-
-[Unity asset store](https://assetstore.unity.com/packages/slug/134311)
 
 ## Support modes
 * [Water](Support-modes-water)
