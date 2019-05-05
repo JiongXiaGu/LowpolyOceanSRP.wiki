@@ -6,9 +6,9 @@ Welcome to the LowpolyOceanSRP wiki!
 ### Ocean shader
 | Type name | Support modes |
 | -- | -- |
-| Tessellation | Close, Fixed, Distance |
-| -_Fixed_ |  |
-| -_Distance _ |  |
+| **Tessellation** | Close, Fixed, Distance |
+| - _Fixed_ |  |
+| - _Distance_ |  |
 | Wave Gerstner | Close, Blend2, Blend4, Blend6 |
 | Main Light | Blinn-Phong |
 | Main Light Style | Pixel, Flat |
