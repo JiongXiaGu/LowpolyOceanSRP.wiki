@@ -1,4 +1,4 @@
-Welcome to the LowpolyWaterSRP wiki!
+Thanks to SRP! Now many features are getting faster.
 
 
 ## Support modes
