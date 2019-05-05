@@ -6,7 +6,9 @@ Supports water surface and under water effects, and under water effects can be s
 
 You can buy the LWRP version in [Unity asset store](https://assetstore.unity.com/packages/slug/134311) or use the [Built-in RP version](https://github.com/JiongXiaGu/LowpolyOcean) for free.
 
-
+## Demo
+- [GoogleDrive](https://drive.google.com/drive/folders/1velKf2LdrW4I9dhpaCaa2XS_lD5siBMy)
+- [BaiduDisk](https://pan.baidu.com/s/1i-1KVi470Ro2tEPD6TGuEQ)
 
 ## Benefits and Features
 - Low polygon style.
