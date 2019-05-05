@@ -7,12 +7,14 @@ Welcome to the LowpolyOceanSRP wiki!
 | Type name | Support modes |
 | -- | -- |
 | Tessellation | Close, Fixed, Distance |
+| -_Fixed_ |  |
+| -_Distance _ |  |
 | Wave Gerstner | Close, Blend2, Blend4, Blend6 |
 | Main Light | Blinn-Phong |
 | Main Light Style | Pixel, Flat |
 | Refraction | Close, Simple, Offst |
 | Refraction Fog(Clarity) | Linear, Exponential, ExponentialSquared |
-| Reflection | Close, Color, CubeTexture, Probes, Plane |
+| Reflection | Close, Color, CubeTexture, Probes |
 | Point Light | Close, Blinn-Phong |
 | Point Light Style | Pixel, Flat |
 | Back Side Main Light | Close, Blinn-Phong |
