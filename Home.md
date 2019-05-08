@@ -22,6 +22,7 @@ You can buy the LWRP version in [Unity asset store](https://assetstore.unity.com
 - Only support **Lightweight RP.Forward** rendering path.
 - Script running version is **.Net4.0**.
 - Most features are too expensive for mobile devices, so **not recommend for mobile devices**.
+- Only support **DX11**.
 
 ## Support modes
 * [Water](Support-modes-water)
