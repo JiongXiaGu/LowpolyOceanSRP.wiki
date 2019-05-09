@@ -6,7 +6,7 @@
 * Configure LWRP. open "Depth Texture" and "Opaque Texture".
 
 ### Create simple water
-* Create a plane, add the component "OceanRenderer", add the material and change the shader to "LowpolyOceanSRP/LowpolyOcean".
+* Clone prefab "LowpolyOcean/Prefabs/WaterTile".
 * Adjustment material or mesh parameters, when configuring, you can use the context menu of "OceanRenderer" and select "UpdateByRenderer" to update components.
 
 ### Create underwater effect
