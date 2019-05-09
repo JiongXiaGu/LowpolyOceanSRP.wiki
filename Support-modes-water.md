@@ -1,6 +1,6 @@
 
 ### Vertex
-| Type name | Support modes |
+| Name | Description |
 | -- | -- |
 | **Tessellation** | Mesh subdivision, Only work in DX11. |
 | - _Fixed_ | Fixed subdivision value. |
@@ -13,7 +13,7 @@
 | - _Blend8_ | Blend up to 8 waves. |
 
 ### Fron Side
-| Type name | Support modes |
+| Name | Description |
 | -- | -- |
 | **Main Light** | Main light lighting model. |
 | - _Blinn-Phong_ | Blinn-Phong. |
@@ -40,7 +40,7 @@
 | - _Probes_ | Use reflective probe. |
 
 ### Back Side
-| Type name | Support modes |
+| Name | Description |
 | -- | -- |
 | **Back Side Main Light** | water back side light lighting model. |
 | - _Blinn-Phong_ | Blinn-Phong |
@@ -59,7 +59,7 @@
 | - _Simple_ | Only supports opaque objects. |
 
 ### Special
-| Type name | Support modes |
+| Name | Description |
 | -- | -- |
 | **FoamStyle** | Foam display style/type. |
 | - _Color_ | Use only color. |
