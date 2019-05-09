@@ -1,4 +1,4 @@
-| Type name | Support modes |
+| Name | Description |
 | -- | -- |
 | **Main Light** |  |
 | - _Attenuation_ |  |
