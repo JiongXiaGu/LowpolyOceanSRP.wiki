@@ -21,11 +21,13 @@
 <p>
 
 * [开始](Start-cn)
-* [水面效果](Support-modes-water-cn)
-* [水底效果](Support-modes-underwater-cn)
+* [水面效果](Water-cn)
+* [水底效果](Underwater-cn)
+* [自定义海浪或涟漪](Custom-wave-cn)
+* [浮力指南](Buoyancy-cn)
 * [性能](Performance-cn)
 * [着色器变体](Shader-variant-cn)
-* [版本信息](Scene-guide-cn)
+* [版本信息](Version-cn)
 
 </p>
 </details>
