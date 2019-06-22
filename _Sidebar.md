@@ -25,7 +25,6 @@
 * [水底效果](Underwater-cn)
 * [自定义浪或涟漪](Custom-wave-cn)
 * [浮力](Buoyancy-cn)
-* [性能](Performance-cn)
 * [着色器变体](Shader-variant-cn)
 * [版本信息](Version-cn)
 
