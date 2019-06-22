@@ -20,7 +20,7 @@
 <summary>Chinese(中文)</summary>
 <p>
 
-* [起始页] (Home-cn)
+* [起始页](Home-cn)
 * [开始](Start-cn)
 * [水面效果](Water-cn)
 * [水底效果](Underwater-cn)
