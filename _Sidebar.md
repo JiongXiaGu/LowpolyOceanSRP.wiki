@@ -1,11 +1,10 @@
 ## Contents 
 
-[Home](Home)
-
 <details>
 <summary>English</summary>
 <p>
 
+* [Home](Home)
 * [Start](Start)
 * [Water support modes](Support-modes-water)
 * [Under water support modes](Support-modes-underwater)
