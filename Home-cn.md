@@ -47,3 +47,15 @@ _Low poly water SRP_ 是一个可高度自定义的水体系统,为低多边形�
     你可以将内容发送到邮箱 jiongxiagu@outlook.com, 我会尽快进行答复.
 
 ## 感谢
+
+Unity Document : https://docs.unity3d.com/Manual/index.html
+
+GPU Gems : https://developer.nvidia.com/gpugems/GPUGems/gpugems_pref01.html
+
+Catlike Coding : https://catlikecoding.com/
+
+Assassin’s Creed III: The tech behind (or beneath) the action : https://www.fxguide.com/featured/assassins-creed-iii-the-tech-behind-or-beneath-the-action/
+
+Reference for HLSL : https://docs.microsoft.com/zh-cn/windows/desktop/direct3dhlsl/dx-graphics-hlsl
+
+Assassin’s Creed: Black Flag – Waterplane : https://simonschreibt.de/gat/black-flag-waterplane/
