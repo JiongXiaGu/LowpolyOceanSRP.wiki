@@ -23,7 +23,7 @@
 * [开始](Start-cn)
 * [水面效果](Water-cn)
 * [水底效果](Underwater-cn)
-* [自定义海浪或涟漪](Custom-wave-cn)
+* [自定义浪或涟漪](Custom-wave-cn)
 * [浮力](Buoyancy-cn)
 * [性能](Performance-cn)
 * [着色器变体](Shader-variant-cn)
