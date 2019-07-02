@@ -15,6 +15,11 @@
 | - _Blend6_ | 使用6个参数生成. |
 | - _Blend8_ | 使用8个参数生成. |
 | - _Blend12_ | 使用12个参数生成. |
+| **Level Wave** | [OceanLevel系统](Custom-wave-cn)生成的浪. |
+| - _Enable_ | 使用多层浪贴图,如 _Gerstner Wave Effect_ 启用该选项. |
+| - _Mirror_ | 使用一张贴图进行镜像平铺,如 _FFT Wave Effect_ 启用该选项. |
+| **Level Ripple** | [OceanLevel系统](Custom-wave-cn)生成的涟漪. |
+| - _Enable_ | 使用多层涟漪贴图,如 _Planar Ripple Effect_ 启用该选项. |
 
 ### 水体正面
 | 名称 | 描述 |
