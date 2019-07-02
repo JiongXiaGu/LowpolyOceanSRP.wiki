@@ -22,7 +22,7 @@
 可以通过 "Assets/LowpolyOceanSRP/LevelEffects/Wave FFT" 进行创建配置文件.
 
 ### Custom Wave
-如果对浪有特殊要求,你可以通过继承类 "JiongXiaGu.LowpolyOceanSRP.Level.WaveEffectBase",创建自己的浪方法.
+如果对浪有特殊要求,你可以通过继承类 "JiongXiaGu.LowpolyOceanSRP.Level.WaveEffectBase",创建自己的浪效果.
 
 ## 涟漪 (Ripple)
 当前内置了一种涟漪模式.
@@ -31,6 +31,9 @@
 一种使用2D的方式计算涟漪.
 
 可以通过 "Assets/LowpolyOceanSRP/LevelEffects/Ripple Planar" 进行创建配置文件.
+
+### Custom Ripple
+如果对涟漪有特殊要求,你可以通过继承类 "JiongXiaGu.LowpolyOceanSRP.Level.RippleEffectBase",创建自己的涟漪效果.
 
 ## 泡沫 (Foam)
 
