@@ -1,10 +1,30 @@
 层次系统,自由的定义和控制海浪,涟漪和泡沫效果.
 
-![1](https://github.com/JiongXiaGu/LowpolyOceanSRP/wiki/Level-system-cn/Images/OceanLevelComponent.PNG)
-!(1)[https://github.com/JiongXiaGu/LowpolyOceanSRP/wiki/Level-system-cn/Images/OceanLevelComponent.PNG]
+## Component
+主要控制组件为 "OceanLevel", 就下图这个:
 
-## 浪 (Wave)
-当前内置了两种浪模式,具体区别可见下表:
+[[/Images/OceanLevelComponent.PNG|OceanLevelComponent]]
+
+| 参数名 | 描述 |
+| :-- | :-- |
+| RangeGeneraterShader | 计算层次范围的着色器,使用默认值就好. |
+| **TextureSize** | 主要的贴图大小. |
+| - _LevelTextureSize_ | 层次贴图大小,决定不同层次使用的贴图. |
+| - _WaveTextureSize_ | 浪贴图大小. |
+| - _RippleTextureSize_ | 涟漪贴图大小. |
+| - _FoamTextureSize_ | 泡沫贴图大小. |
+| Radius | 层的半径,决定计算的区域大小, Transform组件的比例(Scale)会影响真实的半径. |
+| Wave | [浪效果配置](#Wave). |
+| Ripple | [涟漪效果配置](#Ripple) |
+| Foam | [泡沫效果配置](#Foam) |
+| WaveFoam | 根据浪生成的泡沫效果配置. |
+| RippleFoam | 根据涟漪生成的泡沫效果配置. |
+| **Definitions** | 细节定义,排序方式应该根据 _Scale_ 从小到大,就像上面的图片显示的那样. |
+| - _Scale_ | 区域比例,范围在0~1,指定这个层次的大小. |
+| - _Contents_ | 计算的内容.你可以在不同的层次决定计算不同的内容,比如说靠后的层次可能就不需要计算涟漪,那样可以节省性能. |
+
+## Wave
+浪,当前提供了两种浪效果,具体区别可见下表:
 
 | 功能 | Gerstner Wave | FFT |
 | :--: | :--: | :--: |
@@ -12,31 +32,53 @@
 | 多样性 | 单调 | 绚丽 |
 | 浮力 | CPU直接计算偏移 | 偏移贴图拷贝到CPU内存 |
 | 性能 | 10 分 | 8 分 |
-| [材质选项](Water-cn) | 仅支持"Enable"选项 | 仅支持"Mirror"选项 |
+| 材质选项 | 仅支持"Enable"选项 | 仅支持"Mirror"选项 |
+
+在使用时应该注意材质的配置,浪有两种平铺模式,分别是 根据世界坐标生成 和 镜像平铺到世界,不同的平铺模式使用的关键词不同,可以依照上表进行检查.
+
+[[/Images/WaveShaderOptions.PNG|0]]
 
 ### Gerstner Wave
 适合制作可以无限航行的海面,使用多个波叠加而成.
+
+位移量可以在CPU直接进行计算.
 
 可以通过 "Assets/LowpolyOceanSRP/LevelEffects/Wave Gerstner" 进行创建配置文件.
 
 ### FFT Wave
 可以做无限的海面,因为是镜像平铺,所以在平铺接缝处会有瑕疵,适合做固定场景的无限海面.
 
+位移量是通过拷贝GPU计算结果.
+
 可以通过 "Assets/LowpolyOceanSRP/LevelEffects/Wave FFT" 进行创建配置文件.
 
 ### Custom Wave
-如果对浪有特殊要求,你可以通过继承类 "JiongXiaGu.LowpolyOceanSRP.Level.WaveEffectBase",创建自己的浪效果.
+如果对浪有特殊要求,可以通过继承类 "JiongXiaGu.LowpolyOceanSRP.Level.WaveEffectBase",创建自己的效果.
 
-## 涟漪 (Ripple)
-当前内置了一种涟漪模式.
+## Ripple
+涟漪,当前提供了一种涟漪模式.
 
 ### Planar Ripple
 一种使用2D的方式计算涟漪.
 
+位移量是通过拷贝GPU计算结果, 因为图片格式的问题,计算量会至少提高4倍.
+
 可以通过 "Assets/LowpolyOceanSRP/LevelEffects/Ripple Planar" 进行创建配置文件.
 
 ### Custom Ripple
-如果对涟漪有特殊要求,你可以通过继承类 "JiongXiaGu.LowpolyOceanSRP.Level.RippleEffectBase",创建自己的涟漪效果.
+如果对涟漪有特殊要求,可以通过继承类 "JiongXiaGu.LowpolyOceanSRP.Level.RippleEffectBase",创建自己的效果.
 
-## 泡沫 (Foam)
+## Foam
+泡沫, 泡沫生成分为 浪产生的泡沫, 涟漪产生的泡沫, 指定区域生成泡沫.
+
+不过当前只提供了指定区域生成泡沫的方法, 因为我发现当前艺术风格不需要很多泡沫效果就可以很漂亮,不过我会尝试使用粒子完善泡沫效果.
+
+### Custom Foam
+提供了一些泡沫效果的接口,如果有需要可以很容易的拓展泡沫效果.
+
+如果对泡沫区域有特殊要求,可以通过继承类 "JiongXiaGu.LowpolyOceanSRP.Level.FoamEffectBase",创建自己的效果.
+
+如果对浪生成的泡沫有特殊要求,可以通过继承类 "JiongXiaGu.LowpolyOceanSRP.Level.WaveFoamEffectBase",创建自己的效果.
+
+如果对涟漪生成的泡沫有特殊要求,可以通过继承类 "JiongXiaGu.LowpolyOceanSRP.Level.RippleFoamEffectBase",创建自己的效果.
 
