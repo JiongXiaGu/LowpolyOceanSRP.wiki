@@ -1,4 +1,4 @@
-水面分为两个部分,显示效果(折射,反射)和位移效果(海浪,涟漪).显示效果是由水体材质控制,位移可以由材质控制,或者使用[自定义海浪系统](Custom-wave-cn).
+水面分为两个部分,显示效果(折射,反射)和位移效果(海浪,涟漪).显示效果是由水体材质控制,位移可以由材质控制,或者使用[层次系统](Level-system-cn).
 
 ## 支持的功能
 
@@ -15,10 +15,10 @@
 | - _Blend6_ | 使用6个参数生成. |
 | - _Blend8_ | 使用8个参数生成. |
 | - _Blend12_ | 使用12个参数生成. |
-| **Level Wave** | [OceanLevel系统](Custom-wave-cn)生成的浪贴图. |
+| **Level Wave** | [层次系统](Level-system-cn)生成的浪贴图. |
 | - _Enable_ | 使用多层浪贴图,如 _Gerstner Wave Effect_ 启用该选项. |
 | - _Mirror_ | 使用一张贴图进行镜像平铺,如 _FFT Wave Effect_ 启用该选项. |
-| **Level Ripple** | [OceanLevel系统](Custom-wave-cn)生成的涟漪贴图. |
+| **Level Ripple** | [层次系统](Level-system-cn)生成的涟漪贴图. |
 | - _Enable_ | 使用多层涟漪贴图,如 _Planar Ripple Effect_ 启用该选项. |
 
 ### 水体正面
@@ -73,7 +73,7 @@
 | - _BlendTexture1x2_ | 使用一张贴图,指定打洞的区域,使用两个位移参数进行混合. |
 | **Foam** | 泡沫生成方式. |
 | - _WaveHeight_ | 根据海浪高度生成. |
-| - _LevelSystem_ | 使用[OceanLevel系统](Custom-wave-cn)生成的泡沫贴图. |
+| - _LevelSystem_ | 使用[层次系统](Level-system-cn)生成的泡沫贴图. |
 | **FoamEyeDepthMode** | 边缘泡沫生成模式. |
 | - _Simple_ | 根据眼镜观察的水体深度进行泡沫生成. |
 | **FoamSphere** | 泡沫球,一种简单的可以指定钓鱼区域的泡沫. |
