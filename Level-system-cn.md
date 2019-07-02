@@ -1,6 +1,6 @@
 层次系统,自由的定义和控制海浪,涟漪和泡沫效果.
 
-# Component
+## Component
 主要控制组件为 "OceanLevel", 就下图这个:
 
 [[/Images/OceanLevelComponent.PNG|OceanLevelComponent]]
@@ -23,7 +23,7 @@
 | - _Scale_ | 区域比例,范围在0~1,指定这个层次的大小. |
 | - _Contents_ | 计算的内容.你可以在不同的层次决定计算不同的内容,比如说靠后的层次可能就不需要计算涟漪,那样可以节省性能. |
 
-# Wave
+## Wave
 浪,当前提供了两种浪效果,具体区别可见下表:
 
 | 功能 | Gerstner Wave | FFT |
@@ -38,14 +38,14 @@
 
 [[/Images/WaveShaderOptions.PNG|0]]
 
-## Gerstner Wave
+### Gerstner Wave
 适合制作可以无限航行的海面,使用多个波叠加而成.
 
 位移量可以在CPU直接进行计算.
 
 可以通过 "Assets/LowpolyOceanSRP/LevelEffects/Wave Gerstner" 进行创建配置文件.
 
-## FFT Wave
+### FFT Wave
 可以做无限的海面,因为是镜像平铺,所以在平铺接缝处会有瑕疵,适合做固定场景的无限海面.
 
 位移量是通过拷贝GPU计算结果.
@@ -86,6 +86,18 @@
 位移量是通过拷贝GPU计算结果, 因为图片格式的问题,计算量会至少提高4倍.
 
 可以通过 "Assets/LowpolyOceanSRP/LevelEffects/Ripple Planar" 进行创建配置文件.
+
+[[/Images/RipplePlanarOptions.PNG|0]]
+
+| 参数名 | 描述 |
+| :-- | :-- |
+| **Shader部分** | 计算着色器,使用默认值就好. |
+| **Quality** |  |
+| UseHalfPrecision | 是否使用一半的精度? |
+| Stride | 采样步幅. |
+| Attenuation | 衰减量. |
+| Speed | 传播速度. |
+| UpdateInterval | 更新间隔. |
 
 ### Custom Ripple
 如果对涟漪有特殊要求,可以通过继承类 "JiongXiaGu.LowpolyOceanSRP.Level.RippleEffectBase",创建自己的效果.
