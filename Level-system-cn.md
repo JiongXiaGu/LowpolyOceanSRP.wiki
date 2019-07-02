@@ -61,7 +61,7 @@
 ### Planar Ripple
 一种使用2D的方式计算涟漪.
 
-位移量是通过拷贝GPU计算结果, 而且计算量至少提升4倍.
+位移量是通过拷贝GPU计算结果, 因为图片格式的问题,计算量会至少提高4倍.
 
 可以通过 "Assets/LowpolyOceanSRP/LevelEffects/Ripple Planar" 进行创建配置文件.
 
