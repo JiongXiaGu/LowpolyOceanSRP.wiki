@@ -94,6 +94,7 @@
 | **Shader部分** | 计算着色器,使用默认值就好. |
 | **Quality** |  |
 | UseHalfPrecision | 是否使用一半的精度? |
+| **Ripple** |  |
 | Stride | 采样步幅. |
 | Attenuation | 衰减量. |
 | Speed | 传播速度. |
