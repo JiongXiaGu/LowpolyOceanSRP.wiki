@@ -1,4 +1,7 @@
-自定义海浪系统,可以根据需要控制海浪,涟漪和泡沫,为不同环境创造不同的海面效果.
+层次系统,自由的定义和控制海浪,涟漪和泡沫效果.
+
+![1](https://github.com/JiongXiaGu/LowpolyOceanSRP/wiki/Level-system-cn/Images/OceanLevelComponent.PNG)
+!(1)[https://github.com/JiongXiaGu/LowpolyOceanSRP/wiki/Level-system-cn/Images/OceanLevelComponent.PNG]
 
 ## 浪 (Wave)
 当前内置了两种浪模式,具体区别可见下表:
