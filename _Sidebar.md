@@ -26,7 +26,7 @@
 * [层次系统](Level-system-cn)
 * [浮力](Buoyancy-cn)
 * [粒子](Particle-cn)
-* [项目构建](Build-project-cn)
+* [项目构建](Build-cn)
 * [版本信息](Version-cn)
 
 </p>
