@@ -26,7 +26,7 @@
 * [层次系统](Level-system-cn)
 * [浮力](Buoyancy-cn)
 * [粒子](Particle-cn)
-* [着色器变体](Shader-variant-cn)
+* [项目构建](Build-cn)
 * [版本信息](Version-cn)
 
 </p>
