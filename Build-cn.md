@@ -1,7 +1,7 @@
 在构建之前,还需要配置一些东西,具体查看下面的说明.
 
-## 着色器变体
-为了实现水底效果着色器变体和一些内置着色器引用,需要配置 [着色器变体合集](https://docs.unity3d.com/Manual/OptimizingShaderLoadTime.html).
+## 配置着色器变体
+为了实现水底效果和一些内置着色器引用,需要配置 [着色器变体合集](https://docs.unity3d.com/Manual/OptimizingShaderLoadTime.html).
 
 ***
 
@@ -22,10 +22,10 @@
 
 ***
 
-2.然后再把着色器变体合集配置到 Graphics->Shader Preloading 内.
+2.然后再把着色器变体合集配置到 Graphics->Shader Preloading.
 
 [[/Images/SaveShaderVariant3.PNG]]
 
 ***
 
-3.然后可以构建项目了.
+3.然后可以正常的构建游戏了.
