@@ -6,8 +6,8 @@
 
 * [Home](Home)
 * [Start](Start)
-* [Water support modes](Support-modes-water)
-* [Under water support modes](Support-modes-underwater)
+* [Water Effect](Water)
+* [Under water Effect](Underwater)
 * [Level system (wave, ripple)](Level-system)
 * [Buoyancy](Buoyancy)
 * [Particle](Particle)
