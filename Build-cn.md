@@ -4,6 +4,7 @@
 为了实现水底效果着色器变体和一些内置着色器引用,需要配置 [着色器变体合集](https://docs.unity3d.com/Manual/OptimizingShaderLoadTime.html).
 
 1. 首先创建着色器变体合集,并且配置它.
+
 这里有两种方法可以使用,可以在这两个选择一个.
 ### 使用提供的快捷方法
 
@@ -22,5 +23,7 @@
 2. 然后再把着色器变体合集配置到 Graphics->Shader Preloading 内.
 
 [[/Images/SaveShaderVariant3.PNG]]
+
+***
 
 3. 然后可以构建项目了.
