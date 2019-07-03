@@ -2,7 +2,9 @@
 <summary>Version 1.4.0, Time 20190701</summary>
 <p>
 
-* 添加可自定义表面位移系统,可以实现自定义海浪和涟漪效果.
+* 添加[层次系统](https://github.com/JiongXiaGu/LowpolyOceanSRP/wiki/Level-system-cn),可以实现自定义的海浪和涟漪效果.
+* 修改乐水底效果遮罩,现在能更好的支持无限大的场景了.
+* 修改了浮力代码.
 
 </p>
 </details>
