@@ -52,8 +52,6 @@
 | **Shaders** | 计算着色器,使用默认值就好. |
 | **Quality** |  |
 | UseHalfPrecision | 是否使用一半的精度? |
-| IsLimitUpdate | 是否限制更新频率? |
-| UpdateInterval | 更新间隔时间,单位为秒. |
 | **Wave** |  |
 | **Parts** | 叠加的波. |
 | - _Amplitude_ | 振幅. |
