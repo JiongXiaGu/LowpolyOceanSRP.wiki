@@ -1,137 +1,130 @@
-层次系统,自由的定义和控制海浪,涟漪和泡沫效果.
+Level system, free to define and control the effects of waves, ripples and foam.
 
 ## Component
-主要控制组件为 "OceanLevel", 可以通过赋值效果配置实现不同的效果,运行时或编辑器模式下都行. 
+The main control component is "OceanLevel", which can be used to implement different effects through the assignment effect configuration, either in player mode or in editor mode.
 
-参数描述见下图:
+Parameter Description:
 
 [[/Images/OceanLevelComponent.PNG|OceanLevelComponent]]
 
-| 参数名 | 描述 |
+| Name | Description |
 | :-- | :-- |
-| RangeGeneraterShader | 计算层次范围的着色器,使用默认值就好. |
-| **TextureSize** | 主要的贴图大小. |
-| - _LevelTextureSize_ | 层次贴图大小,决定不同层次使用的贴图. |
-| - _WaveTextureSize_ | 浪贴图大小. |
-| - _RippleTextureSize_ | 涟漪贴图大小. |
-| - _FoamTextureSize_ | 泡沫贴图大小. |
-| Radius | 层的半径,决定计算的区域大小, Transform组件的比例(Scale)会影响真实的半径. |
-| Wave | [浪效果配置](#Wave). |
-| Ripple | [涟漪效果配置](#Ripple) |
-| Foam | [泡沫效果配置](#Foam) |
-| WaveFoam | 根据浪生成的泡沫效果配置. |
-| RippleFoam | 根据涟漪生成的泡沫效果配置. |
-| **Definitions** | 细节定义,排序方式应该根据 _Scale_ 从小到大.在调节时,场景窗口会简单的显示范围. |
-| - _Scale_ | 区域比例,范围在0~1,指定这个层次的大小比例. |
-| - _Contents_ | 计算的内容.你可以在不同的层次决定计算不同的内容,比如说靠后的层次可能就不需要计算涟漪,那样可以节省性能. |
+| RangeGeneraterShader | Calculate shader, just use the default value. |
+| **TextureSize** |  |
+| - _LevelTextureSize_ | Range texture size. |
+| - _WaveTextureSize_ | Wave texture size. |
+| - _RippleTextureSize_ | Ripple texture size. |
+| - _FoamTextureSize_ | Foam texture size. |
+| Radius | The radius determines the size of the calculated area. The scale of the Transform component affects the real radius. |
+| Wave | [Wave effect configuration](#Wave). |
+| Ripple | [Ripple effect configuration](#Ripple) |
+| Foam | [Foam effect configuration](#Foam) |
+| WaveFoam | Wave foam effect configuration. |
+| RippleFoam | Ripple foam effect configuration. |
+| **Definitions** | The definition of the details, the sorting method should be based on _Scale_ from small to large. When adjusting, the scene window will simply display the range. |
+| - _Scale_ | The ratio of the area, ranging from 0 to 1, specifies the size ratio of this level. |
+| - _Contents_ | Calculated content. You can decide to calculate different content at different levels. For example, the lower level may not need to calculate ripple, which can save performance. |
 
 ## Wave
-浪,当前提供了两种浪效果,具体区别可见下表:
+Wave,Two wave effects are currently available, the specific differences can be seen in the following table:
 
-| 功能 | Gerstner Wave | FFT |
+| Function | Gerstner Wave | FFT |
 | :--: | :--: | :--: |
-| 平铺 | 根据世界坐标生成 | 镜像平铺到世界 |
-| 多样性 | 单调 | 绚丽 |
-| 浮力 | CPU直接计算偏移 | 偏移贴图拷贝到CPU内存 |
-| 性能 | 10 分 | 8 分 |
-| 材质选项 | 仅支持"Enable"选项 | 仅支持"Mirror"选项 |
+| Tile | Generated from world coordinates | Mirror tiled to the world |
+| Buoyancy | CPU directly calculates the offset | Offset texture copy from GPU to CPU |
+| Performance | 10 | 8 |
+| Material options | Only "Enable" option is supported | Only the "Mirror" option is supported |
 
-在使用时应该注意材质的配置,浪有两种平铺模式,分别是 根据世界坐标生成 和 镜像平铺到世界,不同的平铺模式使用的关键词不同,可以依照上表进行检查.
+When using it, you should pay attention to the configuration of the material. Waves have two tile modes, which are generated from world coordinates and mirror tiled to the world. The different tile modes use different keywords, which can be checked according to the above table.
 
 [[/Images/WaveShaderOptions.PNG]]
 
 ### Gerstner Wave
-适合制作可以无限航行的海面,使用多个波叠加而成.
+Use the algorithm provided by [here](https://developer.nvidia.com/gpugems/GPUGems/gpugems_ch01.html).
 
-位移量可以在CPU直接进行计算.
-
-可以通过 "Assets/LowpolyOceanSRP/LevelEffects/Wave Gerstner" 进行创建配置文件.
+Configuration file can be created via "Assets/LowpolyOceanSRP/LevelEffects/Wave Gerstner".
 
 [[/Images/WaveGerstnerOptions.PNG]]
 
-| 参数名 | 描述 |
+| Name | Description |
 | :-- | :-- |
-| **Shaders** | 计算着色器,使用默认值就好. |
+| **Shaders** | Calculate shader, just use the default value. |
 | **Quality** |  |
-| UseHalfPrecision | 是否使用一半的精度? |
-| IsLimitUpdate | 是否限制更新频率? |
-| UpdateInterval | 更新间隔时间,单位为秒. |
+| UseHalfPrecision | Is it calculated using half the precision? |
 | **Wave** |  |
-| **Parts** | 叠加的波. |
-| - _Amplitude_ | 振幅. |
-| - _Steepness_ | 倾斜度. |
-| - _Length_ | 长度. |
-| - _Speed_ | 速度. |
-| - _Angle_ | 角度. |
+| **Parts** |  |
+| - _Amplitude_ | Amplitude. |
+| - _Steepness_ | Steepness. |
+| - _Length_ | Length. |
+| - _Speed_ | Speed. |
+| - _Angle_ | Euler angle. |
 
 ### FFT Wave
-可以做无限的海面,因为是镜像平铺,所以在平铺接缝处会有瑕疵,适合做固定场景的无限海面.
+You can make unlimited sea surface, because it is mirror tiled, so there will be flaws in the tiled joints.
 
-位移量是通过拷贝GPU计算结果.
-
-可以通过 "Assets/LowpolyOceanSRP/LevelEffects/Wave FFT" 进行创建配置文件.
+Configuration file can be created via "Assets/LowpolyOceanSRP/LevelEffects/Wave FFT".
 
 [[/Images/WaveFFTOptions.PNG]]
 
-| 参数名 | 描述 |
+| Name | Description |
 | :-- | :-- |
-| **Shaders** | 计算着色器,使用默认值就好. |
+| **Shaders** | Calculate shader, just use the default value. |
 | **Quality** |  |
-| IsRunningInSceneView | 是否在预览窗口运行? |
-| UseHalfPrecision | 是否使用一半的精度进行计算? |
-| Size | 计算的区域大小. |
-| IsLimitUpdate | 是否限制更新频率? |
-| UpdateInterval | 更新间隔时间,单位为秒. |
-| IsCopyToCPU | 是否将结果拷贝到CPU,如果关闭则计算不了浮力了. |
-| CopyInterval | 拷贝到CPU的间隔时间. |
+| IsRunningInSceneView | Is it running in the preview window? |
+| UseHalfPrecision | Is it calculated using half the precision? |
+| Size | Calculated area size. |
+| IsLimitUpdate | Limit the frequency of updates? |
+| UpdateInterval | The update interval, the unit is seconds. |
+| IsCopyToCPU | Whether to copy the result to the CPU, if it is closed, the buoyancy can not be calculated. |
+| CopyInterval | The interval to copy to the CPU, the unit is seconds. |
 | **Wave** |  |
-| Seed | 种子. |
-| TileSize | 平铺到世界的大小. |
-| TimeScale | 时间缩放. |
-| Amplitude | 浪的振幅. |
-| Lenght | 浪的长度. |
-| Gravity | 重力. |
-| Wind | 风的方向和大小. |
+| Seed | Seed. |
+| TileSize | Tiled world size. |
+| TimeScale | TimeScale. |
+| Amplitude | Amplitude. |
+| Lenght | Lenght. |
+| Gravity | Gravity. |
+| Wind | Direction and strength of the wind. |
  
 ### Custom Wave
-如果对浪有特殊要求,可以通过继承类 "JiongXiaGu.LowpolyOceanSRP.Level.WaveEffectBase",创建自己的效果.
+If you have special requirements for waves, you can create your own effects by inheriting the class "JiongXiaGu.LowpolyOceanSRP.Level.WaveEffectBase".
 
 ## Ripple
-涟漪,当前提供了一种涟漪模式.
+Ripple, there is currently a mode available.
 
 ### Planar Ripple
-一种使用2D的方式计算涟漪.
+A way to calculate ripple using 2D.
 
-位移量是通过拷贝GPU计算结果, 因为图片格式的问题,计算量会至少提高4倍,所以没有提供计算偏移量部分的代码.
+The amount of displacement is calculate on the GPU. Because of the image format problem, the amount of calculation will increase by at least 4 times, so there is no code that provides the CPU to calculate the displacement.
 
-可以通过 "Assets/LowpolyOceanSRP/LevelEffects/Ripple Planar" 进行创建配置文件.
+Configuration file can be created via "Assets/LowpolyOceanSRP/LevelEffects/Ripple Planar".
 
 [[/Images/RipplePlanarOptions.PNG|0]]
 
-| 参数名 | 描述 |
+| Name | Description |
 | :-- | :-- |
-| **Shaders** | 计算着色器,使用默认值就好. |
+| **Shaders** | Calculate shader, just use the default value. |
 | **Quality** |  |
-| UseHalfPrecision | 是否使用一半的精度? |
+| UseHalfPrecision | Is it calculated using half the precision? |
 | **Ripple** |  |
-| Stride | 采样步幅. |
-| Attenuation | 衰减量. |
-| Speed | 传播速度. |
-| UpdateInterval | 更新间隔. |
+| Stride | Stride. |
+| Attenuation | Attenuation. |
+| Speed | The speed of diffusion. |
+| UpdateInterval | The update interval, the unit is seconds. |
 
 ### Custom Ripple
-如果对涟漪有特殊要求,可以通过继承类 "JiongXiaGu.LowpolyOceanSRP.Level.RippleEffectBase",创建自己的效果.
+If you have special requirements for ripple, you can create your own effects by inheriting the class "JiongXiaGu.LowpolyOceanSRP.Level.RippleEffectBase".
 
 ## Foam
-泡沫, 泡沫生成分为 浪产生的泡沫, 涟漪产生的泡沫, 指定区域生成泡沫.
+Foam, foam is divided into foams produced by waves, foams produced by ripple, foams in designated areas.
 
-不过当前只提供了指定区域生成泡沫的方法, 因为我发现当前艺术风格不需要很多泡沫效果就可以很漂亮,不过我会尝试使用粒子完善泡沫效果.
+However, currently only the method of generate foam in the specified area is provided, because I found that the current art style does not require a lot of foam effects can be very beautiful, but I will try to use the particles to perfect the bubble effect.
 
 ### Custom Foam
-提供了一些泡沫效果的接口,如果有需要可以很容易的拓展泡沫效果.
+Provides some foam effect interface, which can easily expand the foam effect if needed.
 
-如果对泡沫区域有特殊要求,可以通过继承类 "JiongXiaGu.LowpolyOceanSRP.Level.FoamEffectBase",创建自己的效果.
+If you have special requirements for the foam area, you can create your own effect by inheriting the class "JiongXiaGu.LowpolyOceanSRP.Level.FoamEffectBase".
 
-如果对浪生成的泡沫有特殊要求,可以通过继承类 "JiongXiaGu.LowpolyOceanSRP.Level.WaveFoamEffectBase",创建自己的效果.
+If you have special requirements for the foam generate by the wave, you can create your own effect by inheriting the class "JiongXiaGu.LowpolyOceanSRP.Level.WaveFoamEffectBase".
 
-如果对涟漪生成的泡沫有特殊要求,可以通过继承类 "JiongXiaGu.LowpolyOceanSRP.Level.RippleFoamEffectBase",创建自己的效果.
+If you have special requirements for the foam generate by the ripple, you can create your own effect by inheriting the class "JiongXiaGu.LowpolyOceanSRP.Level.RippleFoamEffectBase".
