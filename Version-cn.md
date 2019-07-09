@@ -1,4 +1,16 @@
 <details>
+<summary>Version 1.4.1, Time 20190709</summary>
+<p>
+
+* 添加水体散射效果.
+* 更新着色器支持 [SRP Batcher](https://blogs.unity3d.com/2019/02/28/srp-batcher-speed-up-your-rendering/).
+* 添加天空盒渲染示例. 
+* 更新了示例场景.
+
+</p>
+</details>
+
+<details>
 <summary>Version 1.4.0, Time 20190701</summary>
 <p>
 
