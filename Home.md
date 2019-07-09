@@ -42,7 +42,7 @@ You can buy the LWRP version in [Unity asset store](https://assetstore.unity.com
 
    It is not suitable for mobile devices and has good performance on PC.
 
-* Why is your English so strange?
+* Why is your English so weird?
 
    Because my English is not good, many sentences are translated by software, including this one.
 
