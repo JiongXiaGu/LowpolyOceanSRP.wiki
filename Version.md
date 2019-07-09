@@ -1,4 +1,15 @@
 <details>
+<summary>Version 1.4.1, Time 20190709</summary>
+<p>
+
+* Add water scattering effect.
+* Update shader support [SRP Batcher](https://blogs.unity3d.com/2019/02/28/srp-batcher-speed-up-your-rendering/).
+* Update example, add skybox rendering example.
+
+</p>
+</details>
+
+<details>
 <summary>Version 1.4.0, Time 20190701</summary>
 <p>
 
