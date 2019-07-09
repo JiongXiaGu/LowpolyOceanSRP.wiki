@@ -51,6 +51,8 @@ Configuration file can be created via "Assets/LowpolyOceanSRP/LevelEffects/Wave 
 | **Shaders** | Calculate shader, just use the default value. |
 | **Quality** |  |
 | UseHalfPrecision | Is it calculated using half the precision? |
+| IsLimitUpdate | Limit the frequency of updates? |
+| UpdateInterval | The update interval, the unit is seconds. |
 | **Wave** |  |
 | **Parts** |  |
 | - _Amplitude_ | Amplitude. |
