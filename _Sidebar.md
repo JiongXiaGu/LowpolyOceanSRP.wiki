@@ -11,7 +11,6 @@
 * [Level system (wave, ripple)](Level-system)
 * [Buoyancy](Buoyancy)
 * [Particle](Particle)
-* [Build](Build)
 * [Version](Version)
 
 </p>
@@ -28,7 +27,6 @@
 * [层次系统 (浪, 涟漪)](Level-system-cn)
 * [浮力](Buoyancy-cn)
 * [粒子](Particle-cn)
-* [项目构建](Build-cn)
 * [版本信息](Version-cn)
 
 </p>
