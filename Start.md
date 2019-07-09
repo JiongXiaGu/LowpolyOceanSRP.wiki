@@ -1,18 +1,42 @@
-### Configuration environment
+# Environment
 * The [color space](https://docs.unity3d.com/Manual/LinearLighting.html) for all examples is work at "Linear", you can also set the same color space, for better result.
 
 * The [script running version](https://docs.unity3d.com/Manual/dotnetProfileSupport.html) is .Net4.0 .
 
 * Configure LWRP. open "Depth Texture" and "Opaque Texture".
 
-### Create simple water
-* Clone prefab "LowpolyOcean/Prefabs/WaterTile".
-* Adjustment material or mesh parameters, when configuring, you can use the context menu of "OceanRenderer" and select "UpdateByRenderer" to update components.
+# Scene
 
-### Create underwater effect
-* Use "Assets/Create/LowpolyOceanSRP/UnderOceanData" to create underwater effect data.
-* Create an empty gameObject and add component "UnderEffectVolume", add the underwater effect data just created.
-* Create an empty object, add components "MeshFilter", "MeshRenderer", add mesh(this mesh you can find in package "LowpolyOcean/Models/Mark.fbx"), add material and change the shader to "LowpolyOceanSRP/UnderOceanMark", specify the underwater area.
 
-### Build
-* [ShaderVariants](https://docs.unity3d.com/Manual/SL-MultipleProgramVariants.html) need to be configured before Compilation. Can be configured by this shortcut method "Assets/LowpolyOceanSRP/UpdateShaderVariant", select the water material and underwater effect data that need to be compiled, and then execute this method.
+# Build
+Before you build game, you need to do some preparatory work.
+
+## Configurate shader variants
+In order to achieve underwater effect shader variants and some built-in shader references, configuration is required. [Shader Variant Collection](https://docs.unity3d.com/Manual/OptimizingShaderLoadTime.html).
+
+***
+
+1.First create the shader variant collection and configure it.
+
+There are two ways to choose between them.
+### Using the methods provided by package
+
+[[/Images/SaveShaderVariant2.PNG]]
+
+Select the shader variant collection and underwater effect data, and then use this method to automatically configure the used shader variants.
+
+### Using the methods provided by Unity
+
+[[/Images/SaveShaderVariant.PNG]]
+
+This method can obtain all the shadervariations.
+
+***
+
+2.Then configure the shader variant collection to "Graphics->Shader Preloading".
+
+[[/Images/SaveShaderVariant3.PNG]]
+
+***
+
+3.Now you can build the game properly.
