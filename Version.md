@@ -4,7 +4,7 @@
 
 * Add water scattering effect.
 * Update shader support [SRP Batcher](https://blogs.unity3d.com/2019/02/28/srp-batcher-speed-up-your-rendering/).
-* Update example, add skybox rendering example.
+* Update example, add skybox example.
 
 </p>
 </details>
