@@ -24,8 +24,38 @@ You can buy the LWRP version in [Unity asset store](https://assetstore.unity.com
 - Most features are too expensive for mobile devices, so **not recommend for mobile devices**.
 - Only support **DX11**.
 
-## Support modes
-* [Water](Support-modes-water)
-* [Under water](Support-modes-underwater)
+## Q&A
+
+* Has the project been completed? Will it be updated and supported in the future?
+
+    Most of the functions have been completed, but many new functions will be added over time, such as delayed lighting will be added in the later updates, so this is a long-term update project.
+
+* I don't know much about C# or shader. Can I use it?
+
+    It's not a big problem. I've written many functions into components. If you know Unity Engine, it shouldn't be difficult. If you learn examples, I think you can add the water to your own scene.
+
+* Can I use it in the built-in RP?
+
+   No, but you can use the built-in pipeline version.
+
+* How is the performance?
+
+   It is not suitable for mobile devices and has good performance on PC.
+
+* I have more questions or suggestions.
+
+    You can send to jiongxiagu@outlook.com and I will reply as soon as possible.
 
 ## Thanks
+
+Unity Document : https://docs.unity3d.com/Manual/index.html
+
+GPU Gems : https://developer.nvidia.com/gpugems/GPUGems/gpugems_pref01.html
+
+Catlike Coding : https://catlikecoding.com/
+
+Assassin’s Creed III: The tech behind (or beneath) the action : https://www.fxguide.com/featured/assassins-creed-iii-the-tech-behind-or-beneath-the-action/
+
+Reference for HLSL : https://docs.microsoft.com/zh-cn/windows/desktop/direct3dhlsl/dx-graphics-hlsl
+
+Assassin’s Creed: Black Flag – Waterplane : https://simonschreibt.de/gat/black-flag-waterplane/
