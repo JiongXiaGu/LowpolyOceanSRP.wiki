@@ -41,9 +41,7 @@
 [[/Images/WaveShaderOptions.PNG]]
 
 ### Gerstner Wave
-适合制作可以无限航行的海面,使用多个波叠加而成.
-
-位移量可以在CPU直接进行计算.
+算法参考的是 [这里](https://developer.nvidia.com/gpugems/GPUGems/gpugems_ch01.html).
 
 可以通过 "Assets/LowpolyOceanSRP/LevelEffects/Wave Gerstner" 进行创建配置文件.
 
@@ -65,9 +63,7 @@
 | - _Angle_ | 角度. |
 
 ### FFT Wave
-可以做无限的海面,因为是镜像平铺,所以在平铺接缝处会有瑕疵,适合做固定场景的无限海面.
-
-位移量是通过拷贝GPU计算结果.
+可以做无限的海面,因为是镜像平铺,所以在平铺接缝处会有瑕疵.
 
 可以通过 "Assets/LowpolyOceanSRP/LevelEffects/Wave FFT" 进行创建配置文件.
 
