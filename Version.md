@@ -1,4 +1,14 @@
 <details>
+<summary>Version 1.4.2, Time 20190724</summary>
+<p>
+
+* Fix Environment Lighting.
+* Update skybox reflection example.
+
+</p>
+</details>
+
+<details>
 <summary>Version 1.4.1, Time 20190709</summary>
 <p>
 
