@@ -17,14 +17,14 @@ You can buy the LWRP version in [Unity asset store](https://assetstore.unity.com
 - Two lighting styles (pixel and vertice).
 - Compatible with _Lightweight RP_ and _PostProcessing v2_.
 
-## Operating environment
+## Runtime environment
 - Only support **perspective** camera
 - Only support **Lightweight RP.Forward** rendering path.
 - Script running version is **.Net4.0**.
 - Most features are too expensive for mobile devices, so **not recommend for mobile devices**.
 - Only support **DX11**.
 - Currently supported to **Unity 2019.1.x**, **Lightweight RP 5.7.2**, **Core RP 5.7.2**.
-- The runtime environment can be check by add [this script] to any project (https://github.com/JiongXiaGu/LowpolyOcean SRP/blob/master/System Environment.cs).
+- The environment can be check by add [this script] to any project (https://github.com/JiongXiaGu/LowpolyOcean SRP/blob/master/System Environment.cs).
 
 ## Q&A
 
