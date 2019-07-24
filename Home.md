@@ -24,7 +24,7 @@ You can buy the LWRP version in [Unity asset store](https://assetstore.unity.com
 - Most features are too expensive for mobile devices, so **not recommend for mobile devices**.
 - Only support **DX11**.
 - Currently supported to **Unity 2019.1.x**, **Lightweight RP 5.7.2**, **Core RP 5.7.2**.
-- The environment can be check by [this script](https://github.com/JiongXiaGu/LowpolyOceanSRP/blob/master/SystemEnvironment.cs) to any project.
+- The runtime environment can be check with [this script](https://github.com/JiongXiaGu/LowpolyOceanSRP/blob/master/SystemEnvironment.cs)
 
 ## Q&A
 
