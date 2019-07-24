@@ -23,6 +23,7 @@ You can buy the LWRP version in [Unity asset store](https://assetstore.unity.com
 - Script running version is **.Net4.0**.
 - Most features are too expensive for mobile devices, so **not recommend for mobile devices**.
 - Only support **DX11**.
+- Currently supported to Unity 2019.1.x, Lightweight RP 5.7.2, Core RP 5.7.2.
 
 ## Q&A
 
