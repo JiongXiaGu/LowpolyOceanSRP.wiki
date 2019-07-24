@@ -24,6 +24,7 @@ _Low poly water SRP_ 是一个可高度自定义的水体系统,为低多边形�
 - 大多数方法对于移动设备过于昂贵,所以**不推荐在移动设备上运行**.
 - 仅支持等于或高于 **DX11** 的渲染环境.
 - 当前支持到 **Unity2019.1.x**, **Lightweight RP 5.7.2**, **Core RP 5.7.2**.
+- 详细运行环境可以在任意项目中添加 [这脚本](https://github.com/JiongXiaGu/LowpolyOceanSRP/blob/master/SystemEnvironment.cs) 进行检测查询.
 
 ## 常见问题
 
