@@ -1,4 +1,14 @@
 <details>
+<summary>Version 1.4.2, Time 20190724</summary>
+<p>
+
+* 修复环境光.
+* 更新示例的天空盒反射.
+
+</p>
+</details>
+
+<details>
 <summary>Version 1.4.1, Time 20190709</summary>
 <p>
 
