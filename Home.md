@@ -22,7 +22,7 @@ You can buy the LWRP version in [Unity asset store](https://assetstore.unity.com
 - Only support **Lightweight RP.Forward** rendering path.
 - Script running version is **.Net4.0**.
 - Most features are too expensive for mobile devices, so **not recommend for mobile devices**.
-- Only support **DX11**.
+- The Graphics API needs to be higher than or equal to  [**DX11**](https://docs.unity3d.com/Manual/UsingDX11GL3Features.html) or [**OpenGL 4.5**](https://docs.unity3d.com/Manual/OpenGLCoreDetails.html).
 - Currently supported to **Unity 2019.1.x**, **Lightweight RP 5.7.2**, **Core RP 5.7.2**.
 - The runtime environment can be check with [this script](https://github.com/JiongXiaGu/LowpolyOceanSRP/blob/master/SystemEnvironment.cs)
 
