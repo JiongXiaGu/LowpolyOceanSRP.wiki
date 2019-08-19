@@ -1,4 +1,16 @@
 <details>
+<summary>Version 1.5.0, Time 20190820</summary>
+<p>
+
+* Add and update demos.
+* Add the Gerstner Wave quick Creation Tool.
+* Add water surface horizontal reflection tool.
+* Update buoyancy example.
+
+</p>
+</details>
+
+<details>
 <summary>Version 1.4.2, Time 20190724</summary>
 <p>
 
