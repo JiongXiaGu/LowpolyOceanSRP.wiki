@@ -1,4 +1,16 @@
 <details>
+<summary>Version 1.5.0, Time 20190820</summary>
+<p>
+
+* 添加示例场景.
+* 添加 Gerstner Wave 快捷创建工具.
+* 添加水平面反射工具.
+* 更新浮力示例.
+
+</p>
+</details>
+
+<details>
 <summary>Version 1.4.3, Time 20190731</summary>
 <p>
 
