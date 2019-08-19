@@ -22,7 +22,7 @@
 * [开始](Start-cn)
 * [水面效果](Water-cn)
 * [水底效果](Underwater-cn)
-* [细节层次系统 (浪, 涟漪)](Level-system-cn)
+* [细节层次 (浪, 涟漪)](Level-system-cn)
 * [版本信息](Version-cn)
 
 </p>
