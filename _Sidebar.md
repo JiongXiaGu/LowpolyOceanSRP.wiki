@@ -8,7 +8,7 @@
 * [Start](Start)
 * [Water Effect](Water)
 * [Under water Effect](Underwater)
-* [Level system (wave, ripple)](Level-system)
+* [Level of detail (wave, ripple)](Level-system)
 * [Version](Version)
 
 </p>
