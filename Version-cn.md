@@ -1,4 +1,13 @@
 <details>
+<summary>Version 1.4.3, Time 20190731</summary>
+<p>
+
+* 修复在 OpenGL 无法运行的问题.
+
+</p>
+</details>
+
+<details>
 <summary>Version 1.4.2, Time 20190724</summary>
 <p>
 
