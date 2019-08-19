@@ -9,8 +9,6 @@
 * [Water Effect](Water)
 * [Under water Effect](Underwater)
 * [Level system (wave, ripple)](Level-system)
-* [Buoyancy](Buoyancy)
-* [Particle](Particle)
 * [Version](Version)
 
 </p>
@@ -25,8 +23,6 @@
 * [水面效果](Water-cn)
 * [水底效果](Underwater-cn)
 * [层次系统 (浪, 涟漪)](Level-system-cn)
-* [浮力](Buoyancy-cn)
-* [粒子](Particle-cn)
 * [版本信息](Version-cn)
 
 </p>
