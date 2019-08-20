@@ -3,7 +3,7 @@
 <p>
 
 * 添加示例场景.
-* 添加 Gerstner Wave 快捷创建工具.
+* 统一 Gerstner Wave 计算代码, 添加 Gerstner Wave 快捷创建工具.
 * 添加水平面反射工具.
 * 更新浮力示例.
 
