@@ -13,4 +13,5 @@
 
 ## 配置着色器变体
 为了实现水底效果和一些内置着色器引用,需要配置 [着色器变体合集](https://docs.unity3d.com/Manual/OptimizingShaderLoadTime.html).
-实现
+
+实现细节可以参考 [这里](https://docs.unity3d.com/Manual/OptimizingShaderLoadTime.html) .
