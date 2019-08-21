@@ -2,10 +2,14 @@
 <summary>Version 1.5.0, Time 20190901</summary>
 <p>
 
-* 添加示例场景.
+* 添加对移动设备的支持, 优化着色器.
+* 更新到 Unity 2019.2 , LWRP 6.9.1 .
+* 添加和更新示例场景.
 * 统一 Gerstner Wave 计算代码, 添加 Gerstner Wave 快捷创建工具.
 * 添加水平面反射工具.
 * 更新浮力示例.
+* 移除 "Foam sphere" 模式.
+* 移除 "焦散(Caustics)的单个图片" 模式, 现在只能创建 Texture2DArray 格式的焦散动画.
 
 </p>
 </details>
