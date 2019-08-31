@@ -2,7 +2,7 @@
 <summary>Version 1.5.0, Time 20190901</summary>
 <p>
 
-* 添加对移动设备的支持, 优化着色器.
+* 添加对移动设备的支持和优化着色器.
 * 更新到 Unity 2019.2 , LWRP 6.9.1 .
 * 重构 水面效果系统(LOD), 添加了 "OceanSurfaceEffect" 组件替换 "OceanLevel" 组件, 添加了单个效果贴图的支持(之前是Texture2DArray).
 * 统一 Gerstner Wave 计算代码, 添加 Gerstner Wave 快捷创建工具.
