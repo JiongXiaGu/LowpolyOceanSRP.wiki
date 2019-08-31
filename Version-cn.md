@@ -4,13 +4,13 @@
 
 * 添加对移动设备的支持, 优化着色器.
 * 更新到 Unity 2019.2 , LWRP 6.9.1 .
-* 添加和更新示例场景.
+* 重构 水面效果系统(LOD), 添加了 "OceanSurfaceEffect" 组件替换 "OceanLevel" 组件, 添加了单个效果贴图的支持(之前是Texture2DArray).
 * 统一 Gerstner Wave 计算代码, 添加 Gerstner Wave 快捷创建工具.
 * 添加水平面反射工具.
 * 更新浮力代码.
+* 添加和更新示例场景.
 * 移除 "Foam sphere" 模式.
 * 移除 "焦散(Caustics)的单个图片" 模式, 现在只能创建 Texture2DArray 格式的焦散动画.
-* 重构 水面效果系统(LOD), 添加了 "OceanSurfaceEffect" 组件替换 "OceanLevel" 组件, 添加了单个效果贴图的支持(之前是Texture2DArray).
 * 改变了着色器目录结构.
 
 </p>
