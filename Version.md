@@ -1,11 +1,17 @@
 <details>
-<summary>Version 1.5.0, Time 20190820</summary>
+<summary>Version 1.5.0, Time 20190901</summary>
 <p>
 
-* Add and update demos.
-* Add the Gerstner Wave quick Creation Tool.
-* Add water surface horizontal reflection tool.
-* Update buoyancy example.
+* Added support for mobile devices and optimized shaders.
+* Updated to Unity 2019.2, LWRP 6.9.1.
+* Reconstructed Surface Effects System (LOD), added the "OceanSurfaceEffect" component to replace the "OceanLevel" component, and added support for a single effect texture (previously is Texture2DArray).
+* Unify Gerstner Wave calculation code and add Gerstner Wave quick creation tool.
+* Add a horizontal reflection tool.
+* Update buoyancy code.
+* Add and update sample scenarios.
+* Remove the "Foam sphere" mode.
+* Remove the "Caustics single texture" mode, now only create a causal animation in Texture2DArray format.
+* Changed the shader directory structure.
 
 </p>
 </details>
