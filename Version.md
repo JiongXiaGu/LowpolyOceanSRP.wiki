@@ -3,6 +3,7 @@
 <p>
 
 * _OceanRenderer_ Rendering content can be automatically acquired without manual specifying.
+* Optimize some functions.
 * Update sample scene.
 
 </p>
