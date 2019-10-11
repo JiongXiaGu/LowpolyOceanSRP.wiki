@@ -1,4 +1,14 @@
 <details>
+<summary>Version 1.5.1, Time 20191012</summary>
+<p>
+
+* 移除 _OceanRenderer_ 手动指定渲染内容, 现在变为自动获取.
+* 更新示例场景.
+
+</p>
+</details>
+
+<details>
 <summary>Version 1.5.0, Time 20190901</summary>
 <p>
 
