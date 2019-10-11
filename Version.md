@@ -1,4 +1,14 @@
 <details>
+<summary>Version 1.5.1, Time 20191012</summary>
+<p>
+
+* _OceanRenderer_ Rendering content can be automatically acquired without manual specifying.
+* Update sample scene.
+
+</p>
+</details>
+
+<details>
 <summary>Version 1.5.0, Time 20190901</summary>
 <p>
 
