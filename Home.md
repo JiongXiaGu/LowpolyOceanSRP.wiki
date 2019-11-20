@@ -41,7 +41,7 @@ You can buy the LWRP version in [Unity asset store](https://assetstore.unity.com
 
 * How is the performance?
 
-   It is not suitable for mobile devices and has good performance on PC.
+    The performance on the PC is good, and some functions may not be applicable on the mobile (for example, FFT waves).
 
 * Why is your English so weird?
 
