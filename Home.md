@@ -35,10 +35,6 @@ You can buy the LWRP version in [Unity asset store](https://assetstore.unity.com
 
     The performance on the PC is good, and some functions may not be applicable on the mobile (for example, FFT waves).
 
-* Why is your English so weird?
-
-   Because my English is not good, many sentences are translated by software, including this one.
-
 * I have more questions or suggestions.
 
     You can send to jiongxiagu@outlook.com and I will reply as soon as possible.
