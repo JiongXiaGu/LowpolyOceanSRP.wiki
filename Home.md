@@ -27,14 +27,6 @@ You can buy the LWRP version in [Unity asset store](https://assetstore.unity.com
 
 ## Q&A
 
-* Has the project been completed? Will it be updated and supported in the future?
-
-    Most of the functions have been completed, but many new functions will be added over time, such as delayed lighting will be added in the later updates, so this is a long-term update project.
-
-* I don't know much about C# or shader. Can I use it?
-
-    It's not a big problem. I've written many functions into components. If you know Unity Engine, it shouldn't be difficult. If you learn examples, I think you can add the water to your own scene.
-
 * Can I use it in the built-in RP?
 
    No, but you can use the built-in pipeline version.
