@@ -22,8 +22,7 @@ _Low poly water SRP_ 是一个可高度自定义的水体系统,为低多边形�
 - 仅支持 **Lightweight RP.Forward** 渲染路径.
 - 脚本运行在 **.Net4.0**.
 - Graphics API 需要高于或等于 [**DX11**](https://docs.unity3d.com/Manual/UsingDX11GL3Features.html) 或 [**OpenGL 4.1**](https://docs.unity3d.com/Manual/OpenGLCoreDetails.html) 或 **OpenGLES 3.2**, 支持 **Tessellation shaders** 和 **Geometry shader**.
-- 不支持 [**Metal**](https://docs.unity3d.com/Manual/Metal.html).
-- 当前支持到 **Unity2019.1.x**.
+- 不支持 [**Metal**](https://docs.unity3d.com/Manual/Metal.html), 不支持 **苹果设备**.
 - 详细运行环境可以在任意项目中添加 [这脚本](https://github.com/JiongXiaGu/LowpolyOceanSRP/blob/master/SystemEnvironment.cs) 进行检测查询.
 
 ## 常见问题
