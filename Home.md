@@ -22,7 +22,7 @@ You can buy the LWRP version in [Unity asset store](https://assetstore.unity.com
 - Only support **Lightweight RP.Forward** rendering path.
 - Script running version is **.Net4.0**.
 - The Graphics API needs to be higher than or equal to  [**DX11**](https://docs.unity3d.com/Manual/UsingDX11GL3Features.html) or [**OpenGL 4.1**](https://docs.unity3d.com/Manual/OpenGLCoreDetails.html) or **OpenGLES 3.2**, support **Tessellation shaders** and **Geometry shader**.
-- Not supported [**Metal**](https://docs.unity3d.com/Manual/Metal.html).
+- Not supported [**Metal**](https://docs.unity3d.com/Manual/Metal.html) , Not supported **Apple devices**.
 - The runtime environment can be check with [this script](https://github.com/JiongXiaGu/LowpolyOceanSRP/blob/master/SystemEnvironment.cs)
 
 ## Q&A
